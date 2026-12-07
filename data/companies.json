@@ -205,7 +205,7 @@
    },
    "spend": {
     "pct_low_carbon": 27,
-    "basis": "Share of 2024 gross capex to renewables and low-carbon (16% without the Orsted stake)",
+    "basis": "Share of 2024 gross capex to renewables and low-carbon (16% without the Ørsted stake)",
     "estimate": false,
     "fossil_growth": "Several new oil and gas fields sanctioned",
     "weakened": "Retired the 50% low-carbon capex goal; 2030 intensity aim cut to 5-15% from 15-20%"
