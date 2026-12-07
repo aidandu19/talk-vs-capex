@@ -1,0 +1,440 @@
+{
+ "as_of": "2026-12-07",
+ "notes": "One row per company. Every field comes from the cited documents. pct_low_carbon is the share of capital spending the company itself labels low-carbon, renewable or taxonomy-aligned; null when it does not publish a split. 'estimate' marks a share we worked out from two published numbers.",
+ "companies": [
+  {
+   "id": "shell",
+   "name": "Shell",
+   "sector": "Oil and gas",
+   "hq": "UK",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "includes_scope3",
+    "status": "firm",
+    "interim": "Halve scope 1 and 2 by 2030 vs 2016",
+    "interim_kind": "absolute"
+   },
+   "spend": {
+    "pct_low_carbon": 23,
+    "basis": "$5.6bn of $24.4bn capital spending, 2023",
+    "estimate": false,
+    "fossil_growth": "Grow LNG sales 20-30% by 2030 vs 2022; hold oil output at 1.4m b/d",
+    "weakened": "Dropped the 2035 carbon-intensity target; softened 2030 to 15-20%"
+   },
+   "quotes": [
+    {
+     "text": "In total, we invested $5.6 billion in low-carbon solutions in 2023, which was 23% of our capital spending.",
+     "where": "Energy Transition Strategy 2024, p.5"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Shell Energy Transition Strategy 2024",
+     "url": "https://shell.com/ets2024pdf",
+     "date": "2024-03"
+    }
+   ]
+  },
+  {
+   "id": "bp",
+   "name": "BP",
+   "sector": "Oil and gas",
+   "hq": "UK",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "includes_scope3",
+    "status": "ambition",
+    "interim": "Cut scope 1 and 2 by 45-50% by 2030 vs 2019",
+    "interim_kind": "absolute"
+   },
+   "spend": {
+    "pct_low_carbon": 12.5,
+    "basis": "$1.5-2bn a year transition capex of $13-15bn total, midpoints",
+    "estimate": true,
+    "fossil_growth": "About $10bn a year into oil and gas; output to 2.3-2.5m boe/d by 2030",
+    "weakened": "Transition capex cut by over $5bn a year; all 2020 strategy targets retired"
+   },
+   "quotes": [
+    {
+     "text": "investment in transition businesses of $1.5-2bn p.a., over $5bn p.a. lower than previous guidance.",
+     "where": "bp strategy reset, 26 Feb 2025"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Growing shareholder value: a reset bp",
+     "url": "https://www.bp.com/press-and-publications/press-releases/growing-shareholder-value-a-reset-bp",
+     "date": "2025-02-26"
+    }
+   ]
+  },
+  {
+   "id": "exxon",
+   "name": "ExxonMobil",
+   "sector": "Oil and gas",
+   "hq": "US",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "scope12",
+    "status": "ambition",
+    "interim": null,
+    "interim_kind": null
+   },
+   "spend": {
+    "pct_low_carbon": 11,
+    "basis": "~$20bn lower-emission spend 2025-30 against ~$181bn cash capex (midpoints of $27-29bn in 2025 and $28-33bn a year after)",
+    "estimate": true,
+    "fossil_growth": "Upstream output to 5.5m boe/d by 2030 (Permian, Guyana, LNG)",
+    "weakened": "Lower-emission plan went from up to $30bn (Dec 2024) to about $20bn (Dec 2025)"
+   },
+   "quotes": [
+    {
+     "text": "the company is pursuing approximately $20 billion of lower-emission investments between 2025 and 2030",
+     "where": "2030 plan update, 9 Dec 2025"
+    },
+    {
+     "text": "Investing $27-$29 billion of cash capex in 2025 and $28-$33 billion annually in 2026-2030",
+     "where": "Plans to 2030, 11 Dec 2024"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ExxonMobil raises its 2030 plan",
+     "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1198/exxonmobil-raises-its-2030-plan-transformation",
+     "date": "2025-12-09"
+    },
+    {
+     "title": "ExxonMobil announces plans to 2030",
+     "url": "https://corporate.exxonmobil.com/news/news-releases/2024/1211_exxonmobil-announces-plans-to-2030-that-build-on-its-unique-advantages",
+     "date": "2024-12-11"
+    }
+   ]
+  },
+  {
+   "id": "chevron",
+   "name": "Chevron",
+   "sector": "Oil and gas",
+   "hq": "US",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "scope12",
+    "status": "ambition",
+    "interim": "Cut portfolio carbon intensity over 5% by 2028 vs 2016",
+    "interim_kind": "intensity"
+   },
+   "spend": {
+    "pct_low_carbon": null,
+    "basis": "No low-carbon share of the $18-21bn a year capex range is published",
+    "estimate": false,
+    "fossil_growth": "Upstream output to grow 2-3% a year over five years",
+    "weakened": "Capex range cut by $1bn and lower-carbon spend reported cut by a quarter"
+   },
+   "quotes": [
+    {
+     "text": "We'll invest only where we believe we can compete and deliver returns.",
+     "where": "Investor Day transcript, 12 Nov 2025"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Chevron 2025 Investor Day transcript",
+     "url": "https://chevroncorp.gcs-web.com/static-files/f8964224-9b9a-4be6-8644-9f96bd1e1fe4",
+     "date": "2025-11-12"
+    },
+    {
+     "title": "Chevron sets net zero aspiration",
+     "url": "https://www.businesswire.com/news/home/20211011005122/en/Chevron-Sets-Net-Zero-Aspiration-and-New-GHG-Intensity-Target",
+     "date": "2021-10-11"
+    },
+    {
+     "title": "Chevron is cutting low-carbon spending by 25% (Bloomberg)",
+     "url": "https://www.bloomberg.com/news/articles/2024-12-06/chevron-cutting-low-carbon-spending-by-25-amid-belt-tightening",
+     "date": "2024-12-06"
+    }
+   ]
+  },
+  {
+   "id": "totalenergies",
+   "name": "TotalEnergies",
+   "sector": "Oil and gas",
+   "hq": "France",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "scope12",
+    "status": "ambition",
+    "interim": "Cut scope 1 and 2 by 40% by 2030 vs 2015",
+    "interim_kind": "absolute"
+   },
+   "spend": {
+    "pct_low_carbon": 20.5,
+    "basis": "$3.5bn low-carbon of $17.1bn net investment, 2025",
+    "estimate": false,
+    "fossil_growth": "Upstream output up 3.9% in 2025; 37% of spend on new oil and gas projects",
+    "weakened": "Says it cannot adopt a transition plan under EU rules; nature sinks to count from 2030"
+   },
+   "quotes": [
+    {
+     "text": "the Company is not in a position to adopt a transition plan as defined by the European reporting standards",
+     "where": "Sustainability & Climate 2026 Progress Report, p.22"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sustainability & Climate 2026 Progress Report",
+     "url": "https://totalenergies.com/system/files/documents/totalenergies_sustainability-climate-2026-progress-report_2026_en.pdf",
+     "date": "2026-03"
+    },
+    {
+     "title": "TotalEnergies full-year 2025 results",
+     "url": "https://www.businesswire.com/news/home/20260210446051/en",
+     "date": "2026-02-11"
+    }
+   ]
+  },
+  {
+   "id": "equinor",
+   "name": "Equinor",
+   "sector": "Oil and gas",
+   "hq": "Norway",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "includes_scope3",
+    "status": "ambition",
+    "interim": "Cut operated scope 1 and 2 by 50% by 2030 vs 2015",
+    "interim_kind": "absolute"
+   },
+   "spend": {
+    "pct_low_carbon": 27,
+    "basis": "Share of 2024 gross capex to renewables and low-carbon (16% without the Orsted stake)",
+    "estimate": false,
+    "fossil_growth": "Several new oil and gas fields sanctioned",
+    "weakened": "Retired the 50% low-carbon capex goal; 2030 intensity aim cut to 5-15% from 15-20%"
+   },
+   "quotes": [
+    {
+     "text": "we are retiring our 2030 ambition of 50% of gross capex to renewables and low carbon solutions.",
+     "where": "Energy Transition Plan 2025, p.5"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Equinor Energy Transition Plan 2025",
+     "url": "https://cdn.equinor.com/files/h61q9gi9/global/157689be1dd9c492590f770201ab9e21dddd062d.pdf",
+     "date": "2026-02-04"
+    }
+   ]
+  },
+  {
+   "id": "duke",
+   "name": "Duke Energy",
+   "sector": "Utility",
+   "hq": "US",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "unclear",
+    "status": "ambition",
+    "interim": null,
+    "interim_kind": null
+   },
+   "spend": {
+    "pct_low_carbon": 25,
+    "basis": "Regulated zero-carbon generation share of the $103bn 2026-30 plan",
+    "estimate": false,
+    "fossil_growth": "About 8 GW of new gas generation by 2031",
+    "weakened": null
+   },
+   "quotes": [
+    {
+     "text": "Looking to the future, the company plans to add about 8 GW of new natural gas generation by 2031.",
+     "where": "2025 Impact Report, p.9"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Duke Energy 2025 Impact Report",
+     "url": "https://s201.q4cdn.com/583395453/files/doc_downloads/2026/Jul/DE_ImpactReport_2025.pdf",
+     "date": "2026-07"
+    }
+   ]
+  },
+  {
+   "id": "southern",
+   "name": "Southern Company",
+   "sector": "Utility",
+   "hq": "US",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "scope1",
+    "status": "firm",
+    "interim": null,
+    "interim_kind": null
+   },
+   "spend": {
+    "pct_low_carbon": null,
+    "basis": "No low-carbon share of the $80bn five-year plan is published",
+    "estimate": false,
+    "fossil_growth": "Coal units kept open longer (Scherer 3 to 2035, Gaston to 2034); gas co-firing at Bowen",
+    "weakened": "Coal retirement dates pushed back"
+   },
+   "quotes": [
+    {
+     "text": "We have established a GHG reduction goal to reach net zero by 2050.",
+     "where": "Emissions reduction fact sheet, Nov 2025"
+    },
+    {
+     "text": "Southern Company has not established a target for Scope 3 emissions.",
+     "where": "Emissions reduction fact sheet, Nov 2025"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Southern Company 2025 Annual Report",
+     "url": "https://s27.q4cdn.com/273397814/files/doc_financials/2025/ar/2025-Annual-Report.pdf",
+     "date": "2026-03-24"
+    },
+    {
+     "title": "Emissions reduction progress and reporting",
+     "url": "https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/diverse-energy-portfolio/emissions-reduction-reporting-fact-sheet.pdf",
+     "date": "2025-11"
+    }
+   ]
+  },
+  {
+   "id": "nextera",
+   "name": "NextEra Energy",
+   "sector": "Utility",
+   "hq": "US",
+   "talk": {
+    "net_zero_year": 2045,
+    "scope": "scope12",
+    "status": "firm",
+    "interim": "Cut emissions 82% by 2030 vs 2005",
+    "interim_kind": "absolute"
+   },
+   "spend": {
+    "pct_low_carbon": null,
+    "basis": "The 2025-32 plan splits by business, not by fuel; Energy Resources has a ~30 GW renewables and storage backlog",
+    "estimate": false,
+    "fossil_growth": "4-8 GW of gas generation expected 2030-32; 20 GW+ gas pipeline",
+    "weakened": null
+   },
+   "quotes": [
+    {
+     "text": "Gas-fired generation will play a large role in BYOG, and we are making excellent progress in our development efforts.",
+     "where": "Investor Conference deck, 8 Dec 2025, p.6"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NextEra Energy Investor Conference 2025",
+     "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/news-and-events/events-and-presentations/2025/2025-12-08%20NextEra%20Energy%20Investor%20Conference%20vF.pdf",
+     "date": "2025-12-08"
+    },
+    {
+     "title": "NextEra sustainability report 2025 (GreentechLead summary)",
+     "url": "https://greentechlead.com/sustainability/nextera-energy-sustainability-report-2025-98-zero-emissions-power-325-bn-clean-energy-investment-plan-and-real-zero-target-by-2045-53695",
+     "date": "2025"
+    }
+   ]
+  },
+  {
+   "id": "rwe",
+   "name": "RWE",
+   "sector": "Utility",
+   "hq": "Germany",
+   "talk": {
+    "net_zero_year": 2040,
+    "scope": "includes_scope3",
+    "status": "firm",
+    "interim": null,
+    "interim_kind": null
+   },
+   "spend": {
+    "pct_low_carbon": 94,
+    "basis": "EU taxonomy-aligned share of 2025 capex",
+    "estimate": false,
+    "fossil_growth": "Bidding for 3 GW of German gas plants; US gas plants planned",
+    "weakened": "US offshore wind paused; lignite exit could slip to 2033"
+   },
+   "quotes": [
+    {
+     "text": "We aim to be carbon neutral by 2040 at the latest, ten years earlier than the EU.",
+     "where": "Annual Report 2025, p.23"
+    }
+   ],
+   "sources": [
+    {
+     "title": "RWE Annual Report 2025",
+     "url": "https://uk.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2025-GJ/RWE-Annual-Report-2025.pdf",
+     "date": "2026-03-10"
+    }
+   ]
+  },
+  {
+   "id": "arcelormittal",
+   "name": "ArcelorMittal",
+   "sector": "Steel",
+   "hq": "Luxembourg",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "scope12",
+    "status": "ambition",
+    "interim": "Up to 10% lower scope 1 and 2 intensity by 2030",
+    "interim_kind": "intensity"
+   },
+   "spend": {
+    "pct_low_carbon": 7,
+    "basis": "$0.3bn decarbonisation capex of $4.3bn, 2025 (company figures, share worked out by SteelWatch)",
+    "estimate": true,
+    "fossil_growth": null,
+    "weakened": "2030 target cut from 25% to up to 10%; hydrogen steel plants in Germany cancelled, France and Spain paused"
+   },
+   "quotes": [
+    {
+     "text": "we now expect to achieve up to a 10% reduction in Scope 1 and 2 emissions intensity by 2030",
+     "where": "Sustainability Report 2025, p.23 (via SteelWatch)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "SteelWatch: Unmasking a deliberate retreat (May 2026)",
+     "url": "https://steelwatch.org/wp-content/uploads/2026/05/26-05-Unmasking-a-deliberate-retreat-AM-CCAR-update-2026.pdf",
+     "date": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "holcim",
+   "name": "Holcim",
+   "sector": "Cement",
+   "hq": "Switzerland",
+   "talk": {
+    "net_zero_year": 2050,
+    "scope": "includes_scope3",
+    "status": "firm",
+    "interim": "Cut scope 1 and 2 per tonne by 24.95% by 2030 vs 2020 (SBTi)",
+    "interim_kind": "intensity"
+   },
+   "spend": {
+    "pct_low_carbon": null,
+    "basis": "No decarbonisation share of capex published in the 2025 statement",
+    "estimate": false,
+    "fossil_growth": null,
+    "weakened": null
+   },
+   "quotes": [
+    {
+     "text": "Holcim is committed to reducing gross Scope 1 and 2 GHG emissions by 24.95% per ton of cementitious materials by 2030",
+     "where": "Sustainability Statement 2025, p.18"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Holcim Sustainability Statement 2025",
+     "url": "https://www.holcim.com/sites/holcim/files/docs/27022026-holcim-sustainability-statement-2025",
+     "date": "2026-02-27"
+    }
+   ]
+  }
+ ]
+}
