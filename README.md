@@ -1,10 +1,10 @@
 # Talk vs Capex
 
-**Do the biggest emitters spend what their climate plans promise?**
+**Do the biggest emitters spend what their climate plans promise?** Twelve companies, each pledge scored against the capital spending behind it, with every number quoted from the company's own documents.
 
-Live page: https://aidandu19.github.io/talk-vs-capex/
+<a href="https://aidandu19.github.io/talk-vs-capex/"><img alt="The loudest climate pledges have the widest gaps: talk and capex scores for eight companies, BP and Shell furthest apart" src="docs/img/hero.png"></a>
 
-![Talk against capex](docs/preview.png)
+**[Open the live page](https://aidandu19.github.io/talk-vs-capex/)** · [What it finds](#what-it-finds-data-as-of-7-dec-2026) · [How it works](#how-it-works)
 
 Twelve high-emitting companies across oil and gas, utilities, steel and cement all have a net zero goal. For each one I read the latest transition plan and capital spending plan, then scored two things with fixed rules:
 
@@ -21,11 +21,20 @@ The gap is talk minus capex.
 - RWE is the only company spending most of its capex on clean power (94% EU taxonomy-aligned).
 - Nine of twelve cut a target or a green budget since 2024. Ten plan more fossil supply.
 
+Every score opens to its evidence:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/evidence-dark.png">
+  <img alt="Shell's card: pledge, spending, recent changes, the quote and the points behind each score" src="docs/img/evidence-light.png" width="560">
+</picture>
+
 ## Why I built it
 
 Transition plans are now a standard input for allocators, lenders and regulators (ISSB, the UK TPT, the EU's CSRD). Most of the language in them is hard to test. Capital spending is the one place a company has to put money where its mouth is, so I lined the two up.
 
 ## How it works
+
+There is no model in the scoring, on purpose. Two people running the rules on the same documents get the same answer.
 
 ```
 data/companies.json   every input, with the quote and source link next to it
